@@ -1,0 +1,11 @@
+{
+  "watch": ["bot.js", "menu.json"],
+  "ignore": [
+    "wwebjs-session/*",
+    ".wwebjs_auth/*",
+    ".wwebjs_cache/*",
+    "sessions.json",
+    "media/*",
+    "**/OneDrive/**"
+  ]
+}

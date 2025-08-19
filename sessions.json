@@ -1,0 +1,79 @@
+{
+  "556596106458@c.us": {
+    "greetedAt": 1755613059668,
+    "lastMenuAt": 1755613059668,
+    "handoffUntil": 0,
+    "awaitingName": false,
+    "askedOnce": true,
+    "customerName": "fulamo",
+    "askedLang": true,
+    "lang": "pt",
+    "askedName": true,
+    "name": "fulano"
+  },
+  "5511916435019@c.us": {
+    "lang": "pt",
+    "name": null,
+    "askedLang": true,
+    "askedName": false,
+    "greetedAt": 0,
+    "lastMenuAt": 0,
+    "handoffUntil": 0
+  },
+  "556592360606@c.us": {
+    "lang": "pt",
+    "name": null,
+    "askedLang": true,
+    "askedName": false,
+    "greetedAt": 0,
+    "lastMenuAt": 0,
+    "handoffUntil": 0
+  },
+  "556598070360@c.us": {
+    "lang": "pt",
+    "name": null,
+    "askedLang": true,
+    "askedName": false,
+    "greetedAt": 0,
+    "lastMenuAt": 0,
+    "handoffUntil": 0
+  },
+  "556599292247@c.us": {
+    "lang": "pt",
+    "name": "Fulano",
+    "askedLang": true,
+    "askedName": true,
+    "greetedAt": 1755616593185,
+    "lastMenuAt": 1755616593185,
+    "handoffUntil": 1755615744319
+  },
+  "556596483239@c.us": {
+    "lang": "pt",
+    "name": "No",
+    "askedLang": true,
+    "askedName": true,
+    "greetedAt": 1755625818764,
+    "lastMenuAt": 1755625880927,
+    "handoffUntil": 0,
+    "lastInvalidHintAt": 0
+  },
+  "556593081346@c.us": {
+    "lang": "pt",
+    "name": null,
+    "askedLang": true,
+    "askedName": false,
+    "greetedAt": 0,
+    "lastMenuAt": 0,
+    "handoffUntil": 0
+  },
+  "5511910803325@c.us": {
+    "lang": "pt",
+    "name": "Você",
+    "askedLang": true,
+    "askedName": true,
+    "greetedAt": 1755618928339,
+    "lastMenuAt": 1755618986762,
+    "handoffUntil": 0,
+    "lastInvalidHintAt": 0
+  }
+}
